@@ -21,14 +21,6 @@
 
 ---
 
-## 📊 Estatísticas e Atividade
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=antoniodevpy&show_icons=true&theme=radical" alt="Estatísticas do GitHub" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=antoniodevpy&layout=compact&theme=radical" alt="Linguagens mais usadas" height="150" />
-</p>
-
----
 
 ## 📫 Vamos nos conectar?
 
