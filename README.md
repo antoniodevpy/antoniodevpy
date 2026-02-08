@@ -10,7 +10,6 @@
 - **Data Science:** Pandas, NumPy, Scikit-Learn, Business Intelligence (FinOps).
 - **Automação:** RPA com Playwright e Selenium, Web Scraping avançado.
 - **Infraestrutura:** Google Cloud Platform (GCP), Firebase, Docker e Docker Compose.
-- **Gestão:** Coordenação de equipes, arquitetura de sistemas e segurança da informação.
 
 ---
 
