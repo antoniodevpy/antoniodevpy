@@ -9,14 +9,7 @@
 - **Linguagens:** Python (Especialista), SQL (PostgreSQL, MySQL, SQL Server), NOSQL (Firebase), PHP e JavaScript.
 - **Data Science:** Pandas, NumPy, Scikit-Learn, Business Intelligence (FinOps).
 - **Automação:** RPA com Playwright e Selenium, Web Scraping avançado.
-- **Infraestrutura:** Google Cloud Platform (GCP), Firebase, Docker e Docker Compose.
-
----
-
-## 🚀 Projetos em Destaque
-
-- **[Cloud Cost Dashboard](https://github.com/antoniodevpy/cloud-cost-dashboard-python):** Análise preditiva de custos de nuvem usando Machine Learning.
-- **[E-commerce Price Intelligence](https://github.com/antoniodevpy/price-intelligence-rpa):** RPA para monitoramento de mercado com persistência SQL e Docker.
+- **Infraestrutura:** Google Cloud Platform (GCP), Firebase.
 
 ---
 
